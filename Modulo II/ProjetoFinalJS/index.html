@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Lista de Tarefas</title>
+</head>
+<body>
+    <main class="container">
+        <section id="section-form-tarefa">
+            <form id="form-tarefa">
+
+                <label for="o-que-fazer">O que fazer</label>
+                <input type="text" name="o-que-fazer" id="o-que-fazer">
+                <label for="quando-fazer">Quando?</label>
+                <input type="date" name="quando-fazer" id="quando-fazer">
+                  <label for="status-tarefa">Status</label>
+                  <select name="status-tarefa" id="status-tarefa">
+                    <option value="pendente">Pendente</option>
+                    <option value="iniciada">Iniciada</option>
+                    <option value="concluida">Concluída</option>
+                  </select>
+                  <button id="botao-salvar">Salvar</button>
+            </form>
+        </section>
+        <section>
+            <h1>Minhas Tarefas</h1>
+            <table class="lista-de-tarefas">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Tarefa</th>
+                        <th>Quando?</th>
+                        <th>Status</th>
+                        <th>Editar</th>
+                        <th>Remover</th>
+                    </tr>
+                </thead>
+                <tbody id="corpo-tabela">
+                </tbody>
+            </table>
+        </section>
+    </main>
+    
+    <script src="script.js"></script>
+
+</body>
+</html>
